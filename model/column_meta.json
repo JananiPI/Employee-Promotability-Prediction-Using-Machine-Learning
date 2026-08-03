@@ -1,0 +1,100 @@
+{
+  "numeric_cols": [
+    "age",
+    "years_at_company",
+    "previous_promotions",
+    "no_of_trainings",
+    "avg_training_score",
+    "kpi_met_percent",
+    "projects_handled",
+    "avg_working_hours",
+    "manager_rating",
+    "attendance_percent",
+    "awards_won",
+    "certifications",
+    "last_performance_score"
+  ],
+  "categorical_cols": [
+    "department",
+    "region",
+    "education"
+  ],
+  "categorical_options": {
+    "department": [
+      "Engineering",
+      "Finance",
+      "HR",
+      "IT Support",
+      "Marketing",
+      "Operations",
+      "Sales"
+    ],
+    "region": [
+      "Central",
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "education": [
+      "Bachelors",
+      "Diploma",
+      "Masters",
+      "PhD"
+    ]
+  },
+  "numeric_ranges": {
+    "age": [
+      21.0,
+      57.0
+    ],
+    "years_at_company": [
+      0.2,
+      30.0
+    ],
+    "previous_promotions": [
+      0.0,
+      5.0
+    ],
+    "no_of_trainings": [
+      0.0,
+      9.0
+    ],
+    "avg_training_score": [
+      30.0,
+      100.0
+    ],
+    "kpi_met_percent": [
+      11.5,
+      100.0
+    ],
+    "projects_handled": [
+      0.0,
+      17.0
+    ],
+    "avg_working_hours": [
+      5.0,
+      12.2
+    ],
+    "manager_rating": [
+      1.0,
+      5.0
+    ],
+    "attendance_percent": [
+      70.6,
+      100.0
+    ],
+    "awards_won": [
+      0.0,
+      1.0
+    ],
+    "certifications": [
+      0.0,
+      6.0
+    ],
+    "last_performance_score": [
+      1.0,
+      5.0
+    ]
+  }
+}
